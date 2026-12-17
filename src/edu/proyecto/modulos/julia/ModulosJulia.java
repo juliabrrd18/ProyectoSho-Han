@@ -15,6 +15,21 @@ public class ModulosJulia {
                             -------
                            """);
 
+           case '2' -> System.out.println("""
+                            -------
+                           |   *   |
+                           |       |
+                           |   *   |
+                            -------
+                           """);
+           case '3' -> System.out.println("""
+                            -------
+                           |   *   |
+                           |   *   |
+                           |   *   |
+                            -------
+                           """);
+
        }
 
     }
