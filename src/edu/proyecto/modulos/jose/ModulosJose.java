@@ -11,7 +11,7 @@ public class ModulosJose {
     }
     public static void dibujarDado(int dado){
         switch (dado){
-            case'4':
+            case'4'->{
                 System.out.println("""
                          -------
                         |    * *    |
@@ -19,8 +19,8 @@ public class ModulosJose {
                         |           |
                           -------
                         """);
-                break;
-            case'5':
+            }
+            case'5'->{
                 System.out.println("""
                          -------
                         |    * *    |
@@ -28,8 +28,8 @@ public class ModulosJose {
                         |     *     |
                           -------
                         """);
-                break;
-            case'6':
+            }
+            case'6'->{
                 System.out.println("""
                          -------
                         |    * *    |
@@ -37,8 +37,7 @@ public class ModulosJose {
                         |    * *    |
                           -------
                         """);
-                break;
+            }
         }
-
     }
 }
