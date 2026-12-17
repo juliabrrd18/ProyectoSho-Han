@@ -40,4 +40,12 @@ public class ModulosJose {
             }
         }
     }
+    public static void parImparDado(int dado){
+        int pares = dado%2;
+        if (pares == 0){
+            System.out.println("CHO");
+        }else {
+            System.out.println("HAN");
+        }
+    }
 }
