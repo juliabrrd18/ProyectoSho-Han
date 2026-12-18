@@ -46,6 +46,24 @@ public class ModulosJose {
             System.out.println("CHO");
         }else {
             System.out.println("HAN");
+
+
+        }
+    }
+    public static void eleccionDado(){
+        boolean repetir = true;
+        while (repetir){
+            System.out.println("Quieres ser CHO(1) o HAN(2)");
+            int eleccion = new  Scanner(System.in).nextInt();
+            if (eleccion == 1){
+                System.out.println("CHO");
+                repetir = false;
+            }else if (eleccion == 2){
+                System.out.println("HAN");
+                repetir = false;
+            }else {
+                System.out.println("ERROR FATAL ACTIVANDO AUTODESTRUCTIVO");
+            }
         }
     }
 }
